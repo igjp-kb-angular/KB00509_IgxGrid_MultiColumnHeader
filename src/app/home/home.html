@@ -1,0 +1,14 @@
+<div style="max-width: 800px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid primaryKey="ID" [data]="data()" [autoGenerate]="false" width="800px" height="400px" style="--ig-size: var(--ig-size-small)">
+    <igx-column field="ID" width="100px"></igx-column>
+    <igx-column field="CompanyName" width="150px" header="CompanyName"></igx-column>
+    <igx-column field="ContactName" width="150px"></igx-column>
+    <!-- 複数列ヘッダー -->
+    <igx-column-group header="Contact Information">
+      <igx-column field="Country" width="100px"></igx-column>
+      <igx-column field="Address" width="200px"></igx-column>
+      <igx-column field="Phone" width="150px"></igx-column>
+      <igx-column field="Fax" width="150px"></igx-column>
+    </igx-column-group>
+  </igx-grid>
+</div>
